@@ -36,11 +36,12 @@
     "@types/node": "24.19.2",
     "knip": "6.42.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
+    "vite-plus": "0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7",
     "wrangler": "4.152.0",
     "zod": "4.6.7"
   },
   "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7",
     "wrangler": "$wrangler"
   },
   "engines": {
